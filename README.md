@@ -4,6 +4,12 @@ Este projeto é um protótipo de sistema para gestão clínica, desenvolvido com
 
 ---
 
+> ![Estudo](https://img.shields.io/badge/📚-Projeto%20de%20Estudo-8957e5?style=for-the-badge)
+>
+> Trabalho da disciplina de Interação Humano-Computador. Não é um produto em produção: o objetivo é registrar o aprendizado.
+
+---
+
 ## ✨ Funcionalidades
 
 * **Página Inicial (Home):** Layout estruturado para navegação intuitiva do sistema médico.
@@ -35,11 +41,21 @@ Por ser um projeto frontend estático, não é necessária a instalação de dep
 
 3. Abra o arquivo `home.html` no seu navegador de preferência.
 
----
+## 🪪 Licença
 
-## 👨‍💻 Desenvolvedor
-
-**Richard Oliveira**
+Este projeto está sob a licença **MIT**. Veja o arquivo [LICENSE](LICENSE).
 
 ---
-Este projeto está sob a licença MIT.
+
+<div align="center">
+
+<a href="https://github.com/RDEsley"><img src="https://github.com/RDEsley.png?size=200" width="100" alt="Richard Oliveira"></a>
+
+**Richard Oliveira**<br>
+Full Stack Developer · Fundador da [Fate Eight Tech](https://fateeight.com.br)
+
+[GitHub](https://github.com/RDEsley) · [LinkedIn](https://linkedin.com/in/richardesley) · [Portfólio](https://richardesley.dev)
+
+<sub>Feito em Brasília, DF</sub>
+
+</div>
